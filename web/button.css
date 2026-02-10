@@ -1,0 +1,113 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 200;
+    background-color:forestgreen;
+    text-decoration: wavy;
+     
+    
+}
+
+h1{
+    text-align: center;
+    background-color:rgb(37, 162, 162);
+
+
+} 
+div{
+    text-align: center;
+    opacity: unset;
+    background-color: blueviolet;
+}
+h2{
+    text-align: center;
+    background-color: aqua;
+
+}
+div{
+    background-color: blueviolet;
+    opacity: initial;
+    text-align: center;
+    padding: 2px;
+}
+p.dotted{ outline-color: blue;
+    outline-offset: 2px;
+
+
+}
+div2{
+    background-color: aquamarine;
+
+}
+h1{
+    text-decoration: aqua;
+
+}
+
+
+
+
+p {
+  text-decoration-line: overline underline;
+    text-decoration-color: orange purple;
+}
+a {
+    text-decoration-style: wavy;
+    text-decoration-color: red;
+}
+.subscribe_button{
+    background-color: red;
+    border-radius: 2px;
+cursor: pointer;
+margin-right: 8px;
+    color: beige;
+    border:none ;
+    padding: 12px 12px 12px 12px;
+    transition: opacity 0.15s;
+    vertical-align: bottom;
+}
+
+.subscribe_button:hover{
+    opacity: 0.1;
+}
+.subscribe_button:active{
+    opacity: 0.4;
+    
+}
+.join-button{
+    cursor: pointer;
+    background-color: beige;
+    border-color: rgba(0, 0, 255, 0.799);
+    border-style:solid ;
+    border-width:1px ;
+     padding: 12px 15px 12px 20px;
+    color: blue;
+    border-radius:3px ;
+    transition: background-color 1s, color 1s;
+    vertical-align: bottom;
+    
+
+} 
+.join-button:hover{
+    background-color: blue;
+    
+}
+.join-button:active{
+    opacity: 0.8;
+}
+.tweet-button{
+    background-color: blue;
+    color: white;
+    height: 36px;
+    width: 80px;
+    border-radius: 12px;
+    cursor: pointer;
+font-weight: bold;
+font-size: 15px;
+margin :20px 10px 10px 10px;
+vertical-align: bottom;
+box-shadow:5px 5px 10px rgba(0, 0, 0,1);
+transition: box-shadow 0.15s;
+}
+.tweet-button:hover{
+ box-shadow:5px 5px 10px rgba(0, 0, 0,1);   
+}

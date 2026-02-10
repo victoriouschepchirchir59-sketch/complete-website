@@ -1,0 +1,40 @@
+.subscribe-button:hover{
+    opacity: 0.8;
+    background-color: aqua;
+}
+
+.subscribe-button:active{
+    
+    opacity: 0.5;
+}
+.join-button:active{
+    opacity: 0.5;
+}
+.join-button:hover{
+    opacity: 0.8;
+}
+.tweet-button:hover{
+background-color: rgb(26, 173, 173);
+opacity: 0.8;
+}
+.tweet-button:active{
+    opacity: 0.5;
+
+}
+.join-button{
+    transition: opacity 0.15s;
+box-shadow: 5px 5px 5px black;
+transition: box-shadow 0.15s;
+
+    
+
+}
+.tweet-button{
+    box-shadow: 5px 5px 5px black;
+    transition: opacity 0.15s;
+}
+.subscribe-button{
+    box-shadow: 5px 5px 5px brown;
+    transition: opacity 0.15s;
+
+}
