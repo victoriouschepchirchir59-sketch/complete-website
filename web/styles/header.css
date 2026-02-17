@@ -82,7 +82,9 @@ width: 100%;
                
 
              }
-               .search-button {
+               .search-button,
+               .voice-search-button,
+              .upload-icon-cointaner {
                height: 42px;
                width: 60px;
             border-width: 1px;
@@ -91,9 +93,11 @@ width: 100%;
                 margin-right: 12px;
                 position: relative;
                 border-radius: 2px;
+                align-items: center;
+                display: flex;
 
              }
-             .voice-search-button{
+            .voice-search-button{
                 height: 40px;
        width: 40px;
                 border-radius: 20px;
@@ -101,14 +105,14 @@ width: 100%;
                 border-style: solid;
                   border-color: rgb(235, 239, 242);
     
-                position: relative;
+      
   
               }
              
 
              
-             .search-button.tooltip,
-             .voice-search-button.tooltip{
+             .search-button.tooltip
+        {
                content: attr(data-tooltip);
                position: absolute;
                bottom: -30px;
@@ -140,17 +144,18 @@ width: 100%;
                margin-left: 12px;
 
              }
-             .notifications-icons-cointaner{
+             .notification-icons-cointaner{
               position: relative;
              }
              .notifications-count{
               position: absolute;
-              top: -6px;
+              top:1px;
               background-color: red;
               color: white;
-              right: 0px;
-              font-size: 12px;
-              padding: 2px 2px 2px 2px;
+              right: 56px;
+              font-size: 10px;
+              padding: 2px 5px 2px 5px;
+              border-radius: 6px;
              }
              .upload{width: 22px;
                height: 24px;
@@ -191,6 +196,7 @@ width: 100%;
               
 
     }
+    
     .sidebar-link img{
       height: 24px;
       margin-bottom:4px ;
